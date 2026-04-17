@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #2c3e50;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #4a3a8a;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #7a7a9a;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+.info {
+    background: #f4f0ff;
+    border-left: 4px solid #764ba2;
+    padding: 14px 18px;
+    border-radius: 8px;
+    text-align: left;
+    margin-bottom: 24px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.info p + p {
+    margin-top: 6px;
+}
+
+.btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 8px 20px rgba(118, 75, 162, 0.4);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(118, 75, 162, 0.5);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.resultado {
+    margin-top: 28px;
+    padding: 20px;
+    background: #fafbff;
+    border-radius: 12px;
+    text-align: left;
+    border: 1px solid #e5e0f5;
+}
+
+.resultado.oculto {
+    display: none;
+}
+
+.resultado h2 {
+    color: #4a3a8a;
+    font-size: 1.2rem;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+.resultado ul {
+    list-style: none;
+}
+
+.resultado li {
+    padding: 10px 12px;
+    border-bottom: 1px dashed #d8d0ec;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+}
+
+.resultado li:last-child {
+    border-bottom: none;
+}
+
+.resultado li strong {
+    color: #5a4a9a;
+}
+
+.classificacao {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.classificacao.ok {
+    background: #d4edda;
+    color: #155724;
+}
+
+.classificacao.alerta {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.classificacao.perigo {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+footer {
+    margin-top: 24px;
+    color: #aaa;
+    font-size: 0.8rem;
+}
